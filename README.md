@@ -4,6 +4,8 @@ A dependency-free browser extension that fills web forms from CSV rows. It maps 
 
 **Local by design. No account, no analytics, no remote server.**
 
+**[Download the latest release](https://github.com/Mathisoka/bulk-form-autofill/releases/latest)**
+
 ## Screenshots
 
 ![CSV workspace with 25 parsed customer rows](docs/screenshots/csv-workspace.png)

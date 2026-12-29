@@ -1,0 +1,26 @@
+full_name,email,company,country,plan,active,notes
+Alice Martin,alice.martin@example.test,Northwind Labs,France,Pro,yes,Priority onboarding
+Ben Carter,ben.carter@example.test,Blue Finch Studio,United Kingdom,Starter,no,"Called back, confirmed"
+Chloé Dubois,chloe.dubois@example.test,Maison Lumière,France,Enterprise,yes,French-speaking customer
+Daniel Okafor,daniel.okafor@example.test,Maple & Stone,Canada,Pro,yes,Quarterly review
+Emma Wilson,emma.wilson@example.test,Harbor Digital,United States,Starter,yes,New inbound lead
+Felix Bernard,felix.bernard@example.test,Atelier Nord,Belgium,Pro,no,No phone contact
+Grace Lee,grace.lee@example.test,Juniper Works,Canada,Enterprise,yes,Annual contract
+Hugo Moreau,hugo.moreau@example.test,Pixel Rivière,France,Starter,yes,"Notes with a comma, kept intact"
+Isla Thompson,isla.thompson@example.test,Bright Orchard,United Kingdom,Pro,yes,Demo requested
+Jasper Brown,jasper.brown@example.test,Summit Field,United States,Starter,no,Waitlist
+Lina Haddad,lina.haddad@example.test,Cedar Cloud,Canada,Pro,yes,Technical contact
+Marc Dupont,marc.dupont@example.test,Studio Garonne,France,Enterprise,yes,Large team
+Nora Evans,nora.evans@example.test,Willow & Co,United Kingdom,Starter,yes,Website referral
+Oliver Smith,oliver.smith@example.test,Red Kite Systems,United States,Pro,no,Renewal later
+Priya Shah,priya.shah@example.test,Lotus Metric,Canada,Enterprise,yes,Data migration
+Quentin Faure,quentin.faure@example.test,Atelier Brume,Belgium,Starter,yes,Small business
+Ruby Taylor,ruby.taylor@example.test,Fern & Flint,United Kingdom,Pro,yes,Marketing lead
+Sofia Rossi,sofia.rossi@example.test,Alto Design,France,Enterprise,no,Paused account
+Thomas Nguyen,thomas.nguyen@example.test,Delta Meadow,United States,Starter,yes,Self-serve signup
+Uma Patel,uma.patel@example.test,Saffron Apps,Canada,Pro,yes,Product webinar
+Victor Lambert,victor.lambert@example.test,Rive Gauche Studio,France,Enterprise,yes,Custom quote
+Wren Davis,wren.davis@example.test,Copper Pine,United Kingdom,Starter,no,Free trial
+Yara Haddad,yara.haddad@example.test,Olive Tree Labs,Belgium,Pro,yes,Partner referral
+Yasmine Cole,yasmine.cole@example.test,Golden Hour Media,United Kingdom,Starter,yes,Final sample record
+Zachary Moore,zachary.moore@example.test,Clearwater Logic,United States,Enterprise,yes,Security review

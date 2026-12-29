@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bulk Form Autofill</title><link rel="stylesheet" href="popup.css"></head>
+<body><main>
+  <header class="brand"><img src="icons/icon-48.png" width="38" height="38" alt=""><div><h1>Bulk Form Autofill</h1><p>Turn spreadsheet rows into form submissions.</p></div></header>
+  <section id="scanning" class="scanning"><span class="spinner"></span>Looking for a usable form…</section>
+  <section id="detected" hidden>
+    <div class="source"><span class="badge">Form detected</span><span id="source-title"></span></div>
+    <div class="metrics"><div><strong id="form-count">1</strong><span>forms</span></div><div><strong id="field-count">0</strong><span>usable fields</span></div></div>
+    <label id="form-picker-label" for="form-picker">Target form</label><select id="form-picker"></select>
+    <p id="field-sample" class="sample"></p>
+    <button id="open-workspace" class="primary" type="button">Open CSV workspace</button>
+  </section>
+  <section id="error" class="error" hidden role="alert"><strong>No form ready</strong><p id="error-message"></p><button id="retry" type="button">Scan again</button></section>
+  <footer>Local processing · Dry run before any submission</footer>
+</main><script type="module" src="popup.js"></script></body>
+</html>

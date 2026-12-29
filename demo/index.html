@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer intake · Bulk Form Autofill demo</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <main>
+    <header><span class="eyebrow">SAFE PRACTICE SITE</span><h1>Customer intake</h1><p>A local-only form for testing Bulk Form Autofill. Nothing is sent to a server.</p></header>
+    <div class="layout">
+      <section class="card">
+        <form id="customer-form" aria-label="Add customer">
+          <h2>Add customer</h2>
+          <div class="grid">
+            <div><label for="full-name">Full name</label><input id="full-name" name="full_name" required autocomplete="off"></div>
+            <div><label for="email">Email address</label><input id="email" name="email" type="email" required autocomplete="off"></div>
+            <div><label for="company">Company</label><input id="company" name="company" required autocomplete="off"></div>
+            <div><label for="country">Country</label><select id="country" name="country" required><option value="">Choose…</option><option>France</option><option>Belgium</option><option>Canada</option><option>United Kingdom</option><option>United States</option></select></div>
+          </div>
+          <fieldset><legend>Plan</legend><label class="inline"><input type="radio" name="plan" value="Starter" required> Starter</label><label class="inline"><input type="radio" name="plan" value="Pro"> Pro</label><label class="inline"><input type="radio" name="plan" value="Enterprise"> Enterprise</label></fieldset>
+          <label class="inline active"><input id="active" name="active" type="checkbox" value="yes"> Active customer</label>
+          <div><label for="notes">Notes</label><textarea id="notes" name="notes" rows="3"></textarea></div>
+          <button type="submit">Add customer</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </section>
+      <section class="card records">
+        <div class="records-heading"><h2>Recorded customers</h2><span id="record-count">0 records</span></div>
+        <div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Company</th><th>Country</th><th>Plan</th><th>Active</th><th>Notes</th></tr></thead><tbody id="records-body"></tbody></table></div>
+        <p id="empty">No customers yet. Import <code>demo/customers.csv</code> in the extension to begin.</p>
+      </section>
+    </div>
+  </main>
+  <script src="demo.js"></script>
+</body>
+</html>

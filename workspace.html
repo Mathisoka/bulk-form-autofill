@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSV workspace · Bulk Form Autofill</title><link rel="stylesheet" href="workspace.css"></head>
+<body>
+<header class="topbar"><div class="brand"><img src="icons/icon-48.png" width="40" height="40" alt=""><div><strong>Bulk Form Autofill</strong><span>CSV rows → validated web forms</span></div></div><button id="reset-session" class="quiet" type="button">Reset session</button></header>
+<main>
+  <section class="source"><div><span id="session-status" class="status">SETUP</span><h1 id="source-title">Loading form…</h1><a id="source-url" target="_blank" rel="noreferrer"></a></div><div class="safety">Nothing is submitted during setup or dry run.</div></section>
+  <p id="global-error" class="notice error" hidden role="alert"></p>
+  <div class="layout">
+    <div class="setup">
+      <section class="card">
+        <div class="step-heading"><span>1</span><div><h2>Choose your CSV</h2><p>Up to 500 rows. The first row must contain headers.</p></div></div>
+        <label class="file-drop" for="csv-file"><strong>Choose a CSV file</strong><span>or paste its contents below</span></label><input id="csv-file" type="file" accept=".csv,text/csv" hidden>
+        <textarea id="csv-paste" rows="5" placeholder="full_name,email,company…"></textarea>
+        <div class="button-row"><button id="use-pasted" class="secondary" type="button">Use pasted CSV</button><button id="load-sample" class="secondary" type="button">Load 25-row sample</button></div>
+        <p id="data-summary" class="summary">No data loaded yet.</p>
+      </section>
+      <section class="card">
+        <div class="step-heading"><span>2</span><div><h2>Map the fields</h2><p>Review automatic matches before filling anything.</p></div></div>
+        <div class="form-tools"><select id="workspace-form-picker" aria-label="Target form"></select><button id="auto-map" class="text-button" type="button">Match again</button></div>
+        <div class="mapping-wrap"><table class="mapping-table"><thead><tr><th>Form field</th><th>CSV column</th></tr></thead><tbody id="mapping-body"></tbody></table></div>
+      </section>
+      <section class="card">
+        <div class="step-heading"><span>3</span><div><h2>Test, then run</h2><p>Always inspect a dry run before submitting records.</p></div></div>
+        <label class="check"><input id="submit-records" type="checkbox"> Submit each form after filling it</label>
+        <div class="option-row"><label for="delay-ms">Delay between rows (ms)</label><input id="delay-ms" type="number" min="0" max="10000" step="100" value="400"></div>
+        <label class="check"><input id="stop-on-error" type="checkbox" checked> Stop on the first error</label>
+        <button id="dry-run" class="secondary wide" type="button" disabled>Fill first row — no submit</button>
+        <button id="start-run" class="primary wide" type="button" disabled>Start batch</button>
+        <button id="cancel-run" class="danger wide" type="button" hidden>Stop after current action</button>
+        <progress id="run-progress" value="0" max="1" hidden></progress>
+        <p id="run-message" class="run-message" aria-live="polite"></p>
+      </section>
+    </div>
+    <section class="card report-card">
+      <div class="report-heading"><div><h2>Run report</h2><p>Field values are never included in this log.</p></div><button id="download-report" class="secondary" type="button" disabled>Download report</button></div>
+      <div class="report-metrics"><div><strong id="processed-count">0</strong><span>processed</span></div><div><strong id="submitted-count">0</strong><span>submitted</span></div><div><strong id="failed-count">0</strong><span>errors</span></div></div>
+      <div id="report-empty" class="report-empty"><div>✓</div><h3>Your run is safe by default</h3><p>Load a CSV, map the fields and fill one row without submitting. The results will appear here.</p></div>
+      <div id="log-wrap" class="log-wrap" hidden><table class="log-table"><thead><tr><th>Row</th><th>Status</th><th>Message</th><th>Time</th></tr></thead><tbody id="log-body"></tbody></table></div>
+    </section>
+  </div>
+</main>
+<footer>CSV data, mappings and reports stay in this browser. No CAPTCHA or payment-form automation.</footer>
+<script type="module" src="workspace.js"></script>
+</body></html>

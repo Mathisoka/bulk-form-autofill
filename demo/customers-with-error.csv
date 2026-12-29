@@ -1,0 +1,4 @@
+full_name,email,company,country,plan,active,notes
+Valid First,valid.first@example.test,Test Company,France,Pro,yes,This row should pass
+Invalid Country,invalid.country@example.test,Test Company,Atlantis,Pro,yes,This row must stop with an unknown country
+Never Reached,never.reached@example.test,Test Company,Canada,Starter,no,This row must not be processed when stop-on-error is enabled

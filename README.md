@@ -4,6 +4,12 @@ A dependency-free browser extension that fills web forms from CSV rows. It maps 
 
 **Local by design. No account, no analytics, no remote server.**
 
+## Screenshots
+
+![CSV workspace with 25 parsed customer rows](docs/screenshots/csv-workspace.png)
+
+![Run report with 25 processed rows, 25 submissions and no errors](docs/screenshots/run-report.png)
+
 ## What it demonstrates
 
 On the included customer-intake demo, the extension:
